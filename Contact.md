@@ -4,7 +4,7 @@ title: Contact
 ---
 ## You can reach me at:
 
-Dept. of Computer Science and Engineering,     
+Department of Computer Science and Engineering,     
 National Institute of Technology Karnataka,    
 Surathkal, Mangaluru – 575025, Karnataka, India.
 
