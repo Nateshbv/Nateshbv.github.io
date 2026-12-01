@@ -5,14 +5,12 @@ title: Contact
 ## You can reach me at:
 
 Dept. of Computer Science and Engineering,     
-Indian Institute of Information Technology Raichur   
-Wadavatti, Gadwal Road  
-Raichur – 584102, Karnataka, India.
+National Institute of Technology Karnataka,    
+Surathkal, Mangaluru – 575025, Karnataka, India.
 
 
 ## You can reach me virtually: 
 
-nateshbv[at]iiitr[dot]ac[dot]in
 
 
 
