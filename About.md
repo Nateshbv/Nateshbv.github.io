@@ -15,7 +15,7 @@ My academic and research contributions aim to enhance efficiency, scalability, a
 
 ## Academic Background
 
-- Ph.D. from Department of Information Technology, National Institute of Technology Karnataka, Surathkal, Mangalore, Karnataka, India (2016-2021)
+- Ph.D. from Department of Information Technology, National Institute of Technology Karnataka, Surathkal, Mangaluru, Karnataka, India (2016-2021)
 - M.Tech in Computer Network Engineering from The National Institute of Engineering (Autonomous Institute under VTU), Mysore (2012-2014)
 - B.E in Computer Science & Engineering from HMS Institute of Technology (VTU), Tumkur (2007-2011)
 
