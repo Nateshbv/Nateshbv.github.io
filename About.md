@@ -5,7 +5,9 @@ title: About
 
 # About Me
 
-Hello All..!!   I am Dr. Natesha B V working as an Assistant Professor in the Department of Computer Science and Engineering at the Indian Institute of Information Technology (IIIT) Raichur. My research focuses on resource orchestration and service deployment across the computing continuum—spanning Edge, Fog, and Cloud computing, leveraging Edge AI for next-generation applications, including Smart Cities, Smart Industry (Industry 4.0), and 5G-enabled intelligent systems.
+Hello All..!!   I am Dr. Natesha B V, I am serving as an Assistant Professor in the Department of Computer Science and Engineering at NITK Surathkal.
+
+I am passionate about teaching, mentoring, and advancing research through meaningful academic and industry collaborations. My research focuses on resource orchestration and service deployment across the computing continuum—spanning Edge, Fog, and Cloud computing, leveraging Edge AI for next-generation applications, including Smart Cities, Smart Industry (Industry 5.0), and 5G-enabled intelligent systems.
 
 My academic and research contributions aim to enhance efficiency, scalability, and sustainability in distributed computing environments by developing intelligent frameworks for orchestration, optimization, and real-time decision-making.
 
@@ -31,7 +33,8 @@ Research work focused on developing the Fog Frameworks for IoT/IIoT Service Plac
 
 ## Teaching Experience
 
-- Currently working as an Assistant Professor in the Department of Computer Science and Engineering, Indian Institute of Information Technology Raichur, Karnataka, India ( Oct, 2023-Present).
+- Currently working as an Assistant Professor in the Department of Computer Science and Engineering at NITK Surathkal, Mangaluru, Karnataka, India (Dec,2026 -- till Date)
+- Worked as an Assistant Professor in the Department of Computer Science and Engineering, Indian Institute of Information Technology Raichur, Karnataka, India ( Oct, 2023-Nov, 2026).
 - Worked as Assistant Professor in the Department of Data Science and Computer Applications, MIT, MAHE University, Manipal, Udupi, India  (Nov, 2022 to July 2023). 
 - Worked as Teaching Assistant in the Department of Information Technology, NITK, Surathkal, Mangalore, Karnataka, India  (July, 2016 - May,2021).
 - Worked as Assistant Professor in the Department of Computer Science, Rajeev Institute of  Technology, Hassan, Karnataka, India (July, 2014 -June, 2016). 
