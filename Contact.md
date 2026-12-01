@@ -6,7 +6,8 @@ title: Contact
 
 Department of Computer Science and Engineering,     
 National Institute of Technology Karnataka,    
-Surathkal, Mangaluru – 575025, Karnataka, India.
+Surathkal, Mangaluru, 
+Karnataka, India-575025
 
 
 ## You can reach me virtually: 
