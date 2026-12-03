@@ -3,13 +3,11 @@ layout: default
 title: Contact
 ---
 ## You can reach me at:
-#209, II Floor(-2),  
-Department of Computer Science and Engineering,     
-National Institute of Technology Karnataka,    
-Surathkal, Mangaluru, 
-Karnataka, India-575025,
+#209, II Floor(-2)<br>
+Department of Computer Science and Engineering<br>
+National Institute of Technology Karnataka<br>
+Surathkal, Mangaluru, Karnataka, India – 575025<br>
 Office Telephone: +91-824-247-3423
-
 
 ## You can reach me virtually: 
 
