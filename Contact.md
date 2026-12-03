@@ -3,7 +3,7 @@ layout: default
 title: Contact
 ---
 ## You can reach me at:
-#209, II Floor(-2) 
+#209, II Floor(-2),  
 Department of Computer Science and Engineering,     
 National Institute of Technology Karnataka,    
 Surathkal, Mangaluru, 
