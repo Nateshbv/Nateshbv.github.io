@@ -100,10 +100,11 @@ ul {
 
 /* ----- Photo Styling ----- */
 .home-photo {
-  width: 200px;
-  height: 200px;
-  object-fit: cover; /* ensures image fills the circle nicely */
-  border-radius: 50%;
+  width: 75%;             /* Takes up 3/4 of the card's width */
+  max-width: 250px;       /* Keeps it compact */
+  height: auto;           /* Maintains natural photo proportions */
+  object-fit: cover;
+  border-radius: 12px;    /* Soft rounded corners instead of a circle */
   display: block;
   margin: 20px auto;
   border: 3px solid #2c3e50;
