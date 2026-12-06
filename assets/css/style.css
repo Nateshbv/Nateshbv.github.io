@@ -100,7 +100,7 @@ ul {
 
 /* ----- Photo Styling ----- */
 .home-photo {
-  width: 75%;             /* Takes up 3/4 of the card's width */
+  width: 10%;             /* Takes up 3/4 of the card's width */
   max-width: 250px;       /* Keeps it compact */
   height: auto;           /* Maintains natural photo proportions */
   object-fit: cover;
