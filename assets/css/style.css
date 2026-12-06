@@ -100,15 +100,14 @@ ul {
 
 /* ----- Photo Styling ----- */
 .home-photo {
-  width: 10%;             /* Takes up 3/4 of the card's width */
-  max-width: 250px;       /* Keeps it compact */
-  height: auto;           /* Maintains natural photo proportions */
-  object-fit: cover;
-  border-radius: 12px;    /* Soft rounded corners instead of a circle */
+  width: 220px;              /* Controls the width */
+  height: 250px;             /* Reduce or increase this number to set your exact height */
+  object-fit: cover;         /* Crops the bottom slightly instead of squishing your face */
+  object-position: top;      /* Keeps the top of your head and face in frame */
+  border-radius: 16px;       /* Smooth rounded corners */
   display: block;
   margin: 20px auto;
-  border: 3px solid #2c3e50;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 /* ----- Footer ----- */
