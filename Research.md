@@ -4,7 +4,7 @@ title: Research
 ---
 
 ###  Research Statement
-> "My research focuses on **autonomous service orchestration across the Edge–Fog–Cloud computing continuum**, **Edge & Generative AI**, and **secure 5G/6G network slicing**. I design resource-aware optimization frameworks, lightweight industrial acoustic intelligence, and resilient edge systems for safety-critical cyber-physical applications."
+> "My research focuses on **autonomous service orchestration across the Edge–Fog–Cloud computing continuum**, **Edge & Generative AI**. I design resource-aware optimization frameworks, lightweight industrial acoustic intelligence, and resilient edge systems for safety-critical cyber-physical applications."
 
 ## Broad Research Areas
 * Edge, Fog & Cloud Computing (The Computing Continuum)
