@@ -10,7 +10,6 @@ title: Research
 * Edge, Fog & Cloud Computing (The Computing Continuum)
 * Edge AI & TinyML
 * Generative AI & Foundation Models
-* 5G/6G Network Slicing & Infrastructure Security
 * Industrial IoT (IIoT) & Cyber-Physical Systems
 
 ## Research Work and Experience 
@@ -40,7 +39,7 @@ Supervisor: [Prof. Ram Mohana Reddy Guddeti](https://infotech.nitk.ac.in/faculty
 
 ### Edge AI, TinyML & Industrial Intelligence
 * **Acoustic Anomaly Detection & Condition Monitoring:** Lightweight deep learning models leveraging multimodal and acoustic feature representations (MFCC, GFCC, LPC) for real-time fault diagnostics in Industrial IoT (IIoT).
-* **Edge-Native GenAI & Embodied Physical Reasoning:** Small Language Models (SLMs) and Vision-Language Models (VLMs) tailored for physics-informed reasoning, simulator-state supervision, Digital Twins, and synthetic sensor data generation.
+* **Edge-Native GenAI & Embodied Physical Reasoning:** Small Language Models (SLMs) and Vision-Language Models (VLMs) tailored for physics-informed reasoning, simulator-state supervision, Digital Twins, and synthetic sensor data generation for Industrial AI and Robotics.
 * **Efficient Distributed Inference:** Parameter-efficient fine-tuning (PEFT), model quantization, and collaborative edge–fog inference pipelines for resource-constrained hardware.
 
 ### Mission-Critical & Mobility-Aware Continuum Systems
