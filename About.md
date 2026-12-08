@@ -5,12 +5,11 @@ title: About
 
 # About Me
 
-Hello All..!!   I am Dr. Natesha B V, I am serving as an Assistant Professor in the Department of Computer Science and Engineering at NITK Surathkal.
+Hello all! I am Dr. Natesha B V, Assistant Professor in the Department of Computer Science and Engineering at NITK Surathkal.
 
-I am passionate about teaching, mentoring, and advancing research through meaningful academic and industry collaborations. My research focuses on resource orchestration and service deployment across the computing continuum—spanning Edge, Fog, and Cloud computing, leveraging Edge AI for next-generation applications, including Smart Cities, Smart Industry (Industry 5.0), and 5G-enabled intelligent systems.
+Driven by a passion for teaching, mentoring, and impactful academic–industry collaborations, my research explores intelligent resource orchestration and service deployment across the Edge–Fog–Cloud computing continuum. By combining distributed optimization with Edge AI, I work on enabling scalable, sustainable, and real-time intelligence for Industrial AI, autonomous robotics, Industry 5.0, Smart Cities, and 5G-enabled systems.
 
-My academic and research contributions aim to enhance efficiency, scalability, and sustainability in distributed computing environments by developing intelligent frameworks for orchestration, optimization, and real-time decision-making.
-
+I look forward to connecting with peers, researchers, and industry partners working on next-generation distributed systems and intelligent automation.
 ---
 
 ## Academic Background
