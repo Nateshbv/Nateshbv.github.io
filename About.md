@@ -9,7 +9,7 @@ Hello all! I am Dr. Natesha B V, Assistant Professor in the Department of Comput
 
 Driven by a passion for teaching, mentoring, and impactful academic–industry collaborations, my research explores intelligent resource orchestration and service deployment across the Edge–Fog–Cloud computing continuum. By combining distributed optimization with Edge AI, I work on enabling scalable, sustainable, and real-time intelligence for Industrial AI, autonomous robotics, Industry 5.0, Smart Cities, and 5G-enabled systems. 
 
-I look forward to connecting with peers, researchers, and industry partners working on next-generation distributed systems and intelligent automation
+**I look forward to connecting with peers, researchers, and industry partners working on next-generation distributed systems and intelligent automation**
 
 ---
 
