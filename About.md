@@ -5,7 +5,7 @@ title: About
 
 # About Me
 
-Hello all ..! 
+Greetings everyone!
 
 I am Dr. Natesha B V, Assistant Professor in the Department of Computer Science and Engineering at NITK Surathkal.
 
