@@ -9,7 +9,7 @@ title: Research
 ## Broad Research Areas
 * Edge, Fog & Cloud Computing (The Computing Continuum)
 * Edge AI & TinyML
-* Generative AI & Foundation Models
+* Edge-Native Generative AI & Physical Reasoning
 * Industrial IoT (IIoT) & Cyber-Physical Systems
 
 ## Research Work and Experience 
