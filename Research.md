@@ -45,9 +45,10 @@ Supervisor: [Prof. Ram Mohana Reddy Guddeti](https://infotech.nitk.ac.in/faculty
 ### Generative AI, Physical Reasoning & Distributed Foundation Models
 * **Edge-Native GenAI & Embodied Physical Reasoning:** Small Language Models (SLMs) and Vision-Language Models (VLMs) tailored for physics-informed reasoning, simulator-state supervision, Digital Twins, and synthetic sensor data generation for Industrial AI and Robotics.
 * **Efficient Distributed Inference:** Parameter-efficient fine-tuning (PEFT), model quantization, and collaborative edge–fog inference pipelines for resource-constrained environments.
-
+  
 ### Mission-Critical & Mobility-Aware Continuum Systems
-* **SLA-Driven Service Continuity & Stateful Offloading:** Mobility-predictive task migration, risk-aware runtime adaptation, and end-to-end latency guarantees across 5G/6G-enabled Edge–Fog–Cloud infrastructures for Connected and Autonomous Vehicles (V2X), Industrial Robotics, Smart Healthcare, and Industry 5.0.
+* **SLA-Driven Service Continuity & Stateful Offloading:** Mobility-predictive task migration, risk-aware runtime adaptation, and end-to-end latency guarantees across 5G/6G-enabled Edge–Fog–Cloud infrastructures for Connected and Autonomous Vehicles (V2X), Industrial Robotics, Smart Healthcare, and Industry 5.0
+  
 ---
 
 
