@@ -37,7 +37,7 @@ Supervisor: [Prof. Ram Mohana Reddy Guddeti](https://infotech.nitk.ac.in/faculty
 ### Computing Continuum & Autonomous Orchestration
 * **Dynamic Resource & Service Orchestration:** Mathematical modeling, multi-objective optimization (GA, RL, heuristic scheduling), and closed-loop workload placement across heterogeneous Edge–Fog–Cloud architectures.
 * **Cloud-Native Edge Deployments:** Containerized orchestration frameworks (e.g., KubeEdge, Docker/K3s) for automated lifecycle management of distributed applications and 5G/6G-enabled edge services with deterministic QoS/QoE guarantees.
-* **SLA-Driven Service Continuity & Stateful Offloading:** Mobility-predictive task migration, risk-aware runtime adaptation, and end-to-end latency guarantees across 5G/6G-enabled Edge–Fog–Cloud infrastructures for Connected and Autonomous Vehicles (V2X), Industrial Robotics, Smart Healthcare, and Industry 5.0. 
+
 
 ### Edge AI, TinyML & Industrial Intelligence
 * **Acoustic Anomaly Detection & Condition Monitoring:** Lightweight deep learning models leveraging advanced acoustic and multimodal feature representations (MFCC, GFCC, LPC) for real-time fault diagnostics in Industrial IoT (IIoT) and smart manufacturing.
@@ -46,6 +46,10 @@ Supervisor: [Prof. Ram Mohana Reddy Guddeti](https://infotech.nitk.ac.in/faculty
 ### Generative AI, Physical Reasoning & Distributed Foundation Models
 * **Edge-Native GenAI & Embodied Physical Reasoning:** Small Language Models (SLMs) and Vision-Language Models (VLMs) tailored for physics-informed reasoning, simulator-state supervision, Digital Twins, and synthetic sensor data generation for Industrial AI and Robotics.
 * **Efficient Distributed Inference:** Parameter-efficient fine-tuning (PEFT), model quantization, and collaborative edge–fog inference pipelines for resource-constrained environments.
+
+### Mission-Critical & Mobility-Aware Continuum Systems
+* **SLA-Driven Service Continuity & Stateful Offloading:** Mobility-predictive task migration, risk-aware runtime adaptation, and end-to-end latency guarantees across 5G/6G-enabled Edge–Fog–Cloud infrastructures for Connected and Autonomous Vehicles (V2X), Industrial Robotics, Smart Healthcare, and Industry 5.0. 
+
   
 
   
