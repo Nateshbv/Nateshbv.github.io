@@ -8,8 +8,7 @@ title: Research
 
 ## Broad Research Areas
 * Edge, Fog & Cloud Computing (The Computing Continuum)
-* Edge AI & TinyML
-* Edge-Native Generative AI & Physical Reasoning
+* EdgeAI, Edge-Native Generative AI & Physical Reasoning
 * Industrial IoT (IIoT) & Cyber-Physical Systems
 
 ## Research Work and Experience 
@@ -37,7 +36,7 @@ Supervisor: [Prof. Ram Mohana Reddy Guddeti](https://infotech.nitk.ac.in/faculty
 * **Dynamic Resource & Service Orchestration:** Mathematical modeling, multi-objective optimization (GA, RL, heuristic scheduling), and closed-loop workload placement across heterogeneous Edge–Fog–Cloud architectures.
 * **Cloud-Native Edge Deployments:** Containerized orchestration frameworks (KubeEdge, Docker/K3s) for automated lifecycle management of distributed microservices with deterministic QoS/QoE guarantees.
 
-### Edge AI, TinyML & Industrial Intelligence
+### Edge AI & Industrial Intelligence
 * **Acoustic Anomaly Detection & Condition Monitoring:** Lightweight deep learning models leveraging multimodal and acoustic feature representations (MFCC, GFCC, LPC) for real-time fault diagnostics in Industrial IoT (IIoT).
 * **Edge-Native GenAI & Embodied Physical Reasoning:** Small Language Models (SLMs) and Vision-Language Models (VLMs) tailored for physics-informed reasoning, simulator-state supervision, Digital Twins, and synthetic sensor data generation for Industrial AI and Robotics.
 * **Efficient Distributed Inference:** Parameter-efficient fine-tuning (PEFT), model quantization, and collaborative edge–fog inference pipelines for resource-constrained hardware.
