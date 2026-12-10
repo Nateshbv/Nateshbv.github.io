@@ -7,9 +7,11 @@ title: Research
 > "My research focuses on **autonomous service orchestration across the Edge–Fog–Cloud computing continuum**, **Edge & Generative AI**. I design resource-aware optimization frameworks, lightweight industrial acoustic intelligence, and resilient edge systems for safety-critical cyber-physical applications."
 
 ## Broad Research Areas
-* Edge, Fog & Cloud Computing (The Computing Continuum)
-* EdgeAI, Edge-Native Generative AI & Physical Reasoning
-* Industrial IoT (IIoT) & Cyber-Physical Systems
+* Edge–Fog–Cloud Computing (Computing Continuum)
+* Autonomous Service Orchestration and Resource Optimization
+* Industrial IoT (IIoT) and Intelligent Industrial Analytics
+* Cloud-Native Edge Computing and Distributed Systems
+* Edge AI and Generative AI for Industrial Applications
 
 ## Research Work and Experience 
 
