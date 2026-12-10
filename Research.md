@@ -10,7 +10,6 @@ title: Research
 * Edge–Fog–Cloud Computing (Computing Continuum)
 * Autonomous Service Orchestration and Resource Optimization
 * Industrial IoT (IIoT) and Intelligent Industrial Analytics
-* Cloud-Native Edge Computing and Distributed Systems
 * Edge AI and Generative AI for Industrial Applications
 
 ## Research Work and Experience 
